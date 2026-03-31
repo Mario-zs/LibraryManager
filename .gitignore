@@ -1,0 +1,61 @@
+# =========================
+# 🔧 Compilación / Build
+# =========================
+/build/
+/dist/
+/out/
+/target/
+
+# Archivos generados
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# 🧠 NetBeans
+# =========================
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+
+# =========================
+# 🖥️ Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🧪 Logs
+# =========================
+*.log
+
+# =========================
+# ⚙️ Archivos temporales
+# =========================
+*.tmp
+*.swp
+*~
+
+# =========================
+# 🔐 Configuración local
+# =========================
+*.env
+*.properties
+
+# =========================
+# 💾 Base de datos local
+# =========================
+/data/
+*.db
+*.sqlite
+
+# =========================
+# 📦 Distribución
+# =========================
+/dist/
+
+# =========================
+# 📄 Otros
+# =========================
+hs_err_pid*
